@@ -3,7 +3,7 @@
 with open("input.txt", "r", encoding="utf-8") as file:
     contents = file.read()
     items = contents.split("\n")
-counts = {}
+counts: dict[int, int] = {}
 for item in filter(None, items):
     id = int(item)
     if counts.get(id) == None:
